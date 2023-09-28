@@ -34,6 +34,44 @@ getEnergy<-function(duplex){
   ```
 
 ***
+# get_ref_seq_start
+It takes a duplex output and returns start position for the **ref_seq**.
+
+  ```
+get_ref_seq_start <- function(duplex){
+  start <- substr(duplex,1,regexpr(":",duplex)) 
+  start <- gsub("\\(","",start) 
+  start <- gsub("\\)","",start)
+  start <- gsub("&","",start)
+  start <- gsub("\\.","",start)
+  start <- gsub(" ","",start)
+  start <- substr(start,1,regexpr(",",start)-1)
+  start <- as.numeric(start)
+  return(start)
+}
+  ```
+***
+
+# get_ref_seq_end
+It takes a duplex output and returns end position for the **ref_seq**.
+
+  ```
+get_ref_seq_end <- function(duplex){
+  end <- substr(duplex,1,regexpr(":",duplex)) 
+  end <- gsub("\\(","",end) 
+  end <- gsub("\\)","",end)
+  end <- gsub("&","",end)
+  end <- gsub("\\.","",end)
+  end <- gsub(" ","",end)
+  end <- gsub(":","",end)
+  end <- substr(end,regexpr(",",end)+1,nchar(end))
+  end <- as.numeric(end)
+  return(end)
+}
+  ```
+***
+
+
 
 
 # getDuplexEnergy
