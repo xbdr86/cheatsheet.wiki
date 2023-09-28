@@ -20,6 +20,7 @@ getRNADuplex<-function(ref_seq,target_seq){
   return(energy)
 }
   ```
+Example: **ref_seq** `TCAGTGCACTACAGAACTTTGT` and **target_seq** `CATGACTATGAGGTCACATGTGCTGCGGTGTGTGCGG`. The output is `.((.((((.((((..(((((((&.)))))))....)))).)))).)).   1,22  :   7,31  (-13.10)`.
 
 
 # getDuplexEnergy
