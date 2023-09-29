@@ -71,7 +71,23 @@ get_ref_seq_end <- function(duplex){
   ```
 ***
 
+# get_footprint_seq
+It takes a **duplex** output plus the original **target_seq** and returns fooprint sequence of the position where the duplex is expected to happen.
 
+  ```
+get_footprint_seq <- function(duplex,target_seq){
+  start <- substr(duplex,regexpr(":",duplex)+1,nchar(duplex)) 
+  start <- substr(start,1,regexpr("\\(",start)-1) 
+  start <- gsub(" ","",start)
+  end <- as.numeric(substr(start,regexpr(",",start)+1,nchar(start))) 
+  start <- as.numeric(substr(start,1,regexpr(",",start)-1))
+  
+  footprint <- as.character(target_seq)
+  footprint <- substr(footprint,start,end)
+  return(footprint)
+}
+  ```
+***
 
 
 # getDuplexEnergy
