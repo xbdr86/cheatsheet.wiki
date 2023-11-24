@@ -13,6 +13,7 @@
 1. Type `pymol ranked_0.pdb`. Lowest ranked files are the better ones. Already contain structures with energy minimisation.
 2. Manually check the corresponding files `ranked_0_PAE.png`. This plot displays the areas of higher and lower confidence of the AF model. The  plot will always display high confidence for protein_1 and protein_2 structures (concatenated from N-terminal to C-terminal) on the upper left corner and the lower right corner. Then look for confidence zones for the protein_1 and protein_2 interaction on the upper right and lower left corners. Ideally, no interactions will leave these spaces yellow (low confidence) or dark blue (high confidence, potential interaction). Some times, intermediate confidence colours can appear but one needs to be cautious on its interpretation. 
 
+More information [Lab Book AlphaFold](https://labbook.au.dk/display/CC/AlphaFold)
 
 
 
