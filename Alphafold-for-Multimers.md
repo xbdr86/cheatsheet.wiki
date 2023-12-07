@@ -15,5 +15,5 @@
 
 More information [Lab Book AlphaFold](https://labbook.au.dk/display/CC/AlphaFold)
 
-
+https://docs.google.com/spreadsheets/d/1zD2fNYzyZQlvplQM_WEnTjD5ibVC4F0ImknhG-BxKus/edit?usp=sharing
 
