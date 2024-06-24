@@ -1,0 +1,1 @@
+1. Copy scripts `AlphaPulldown_msa.sh` and `AlphaPulldown_gpu.sh` from /opt/bioxray/scripts.
