@@ -6,4 +6,4 @@
 6. Run `make_candidates` to generate the file `candidates.txt` with the names of all the .pkl files that were generated, and move it one directory up. Make a `bait.txt` containing the name of the bait(s).
 7. Run `sh AlphaPulldown_gpu.sh` to model interactions.
 8. Wait for all models to be generated under the folder `pulldown`. There will be one folder of results generated for each bait and target combination.
-9. You can view the results with a visualization program running `PAE_viewer`.
+9. You can view the results with a visualization program running `PAE_viewer` from your upper folder.
