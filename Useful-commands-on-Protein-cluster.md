@@ -1,0 +1,1 @@
+Mount the 1TB storage disk `cd /emcc/au730837`
